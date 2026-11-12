@@ -93,23 +93,43 @@ P2. Read a number and print whether it is positive, negative, or zero.
 //P3 Read a 3-digit number and print the sum of its digits. (Hint: think about what / 10 and % 10 do.)
 
 // #include <iostream>
+// #include <cstdlib>
 // using namespace std;
 
 // int main(){
 //      long long n;
 //      long long sum = 0; 
-//     //   cin >> n ;
-
-//       if(cin >> n){
-//         while(n != 0){
+//       cin >> n ;
+//       n = abs(n);
+     
+//         while(n > 0){
 //             long long digit = n%10;
 //             sum = sum +  digit;
 //             n = n/10;
 //         }
-//       }
+      
      
 //       cout << sum << '\n';
 
+
+//     return 0;
+// }
+
+
+
+// P4. Read a number of days and print how many weeks and leftover days it makes.
+
+
+// #include <iostream>
+// using namespace std;
+
+// int main(){
+
+//     long long days;
+//     cin >> days;
+
+//     cout <<  days / 7 << '\n';
+//     cout <<  days % 7 << '\n';
 
 //     return 0;
 // }
@@ -122,11 +142,24 @@ P2. Read a number and print whether it is positive, negative, or zero.
 
 
 
-
-
-
-
-// P4. Read a number of days and print how many weeks and leftover days it makes.
-
-
 // P5. Read three numbers and print the largest, using only if/else and no arrays. (This is your running-max idea with three values.)
+//  #include <iostream>
+//  using namespace std;
+
+//  int main(){
+//     long long a , b , c;
+//     cin >> a >> b >> c;
+
+//     // long long largest = (a>=b && a>=c) ? a : ((b>=a && b>=c) ? b : c);
+//     long long largest = a;
+//     if(b>=a){
+//         largest = b;
+//     }
+//     if(c>=a && c >= b){
+//         largest = c;
+//     }
+    
+//     cout << largest;
+
+//     return 0;
+//  }
