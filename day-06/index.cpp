@@ -1,7 +1,7 @@
-#include<iostream>
-#include<vector>
-#include<algorithm>
-using namespace std;
+// #include<iostream>
+// #include<vector>
+// #include<algorithm>
+// using namespace std;
 
 
 // int main(){
@@ -27,14 +27,14 @@ using namespace std;
 //     return 0;
 // }
 
-int main(){
-    vector<int> v = {4,1,8,2,9};
+// int main(){
+//     vector<int> v = {4,1,8,2,9};
 
-    sort(v.begin(), v.end(), greater<int>());
+//     sort(v.begin(), v.end(), greater<int>());
 
-    for(int i = 0; i < v.size(); i++){  
-        cout << v[i] << " " ;   
-    }
+//     for(int i = 0; i < v.size(); i++){  
+//         cout << v[i] << " " ;   
+//     }
 
-    return 0;
-}
+//     return 0;
+// }
