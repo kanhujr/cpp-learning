@@ -76,3 +76,74 @@ Time Complexity: O(N²), as the rows contain 1, 2, 3, ..., N stars. The total nu
 
 Space Complexity: O(1), because only the loop counters are needed. The stars are printed directly without storing the pattern.
 */
+
+// ***********************************************************************
+// Calculate the Area of a Rectangle
+// In this real-life example, we create a program to calculate the area of a rectangle (by multiplying the length and width):
+
+/*
+
+#include <iostream>
+using namespace std;
+
+int main(){
+  int length = 4 ;
+  int breadth = 6;
+  
+    int area = length * breadth;
+    
+    cout << "Length : " << length << "\n" ;
+    cout << "Breadth : " << breadth << "\n" ;
+    cout << "Area of the rectangle : " << area << "\n" ;
+  }
+  
+  */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// ***************************************************************************
+/*
+Given four numbers A, B, C and D. Print the result of the following equation :
+
+ X = (A * B) - (C * D).
+
+Input
+Only one line containing 4 separated numbers A, B, C and D ( - 105  ≤  A, B, C, D  ≤  105).
+
+Output
+Print "Difference  =  " without quotes followed by the equation result.
+*/
+
+/*
+
+#include<iostream>
+using namespace std;
+
+int main(){
+  
+long long A,B,C,D;
+cin >> A >> B >> C >> D;
+
+cout << "Difference = " << (A * B) - (C * D) << "\n";
+
+return 0;
+}
+*/
