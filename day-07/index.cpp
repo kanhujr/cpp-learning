@@ -48,9 +48,9 @@ using namespace std;
 
 class Solution2{
   public:
-  
+
   void pattern(int n){
-    
+
   for(int i=0; i<n; i++){
     for(int j=0; j<=i; j++){
       cout << "*";
@@ -62,15 +62,15 @@ class Solution2{
 
 int main (){
   int N = 4;
-  
+
   Solution2 sol; // Create object
   sol.pattern(N); // call function
-  
+
   return 0;
 }
 */
 
-/* 
+/*
 
 Time Complexity: O(N²), as the rows contain 1, 2, 3, ..., N stars. The total number of stars printed is: 1 + 2 + 3 + ... + N = N x (N + 1) / 2. Therefore, the total work grows quadratically.
 
@@ -89,35 +89,113 @@ using namespace std;
 int main(){
   int length = 4 ;
   int breadth = 6;
-  
+
     int area = length * breadth;
-    
+
     cout << "Length : " << length << "\n" ;
     cout << "Breadth : " << breadth << "\n" ;
     cout << "Area of the rectangle : " << area << "\n" ;
   }
-  
+
   */
 
+// ******************************************************************************
+#include <iostream>
+using namespace std;
 
+/*void pattern1(int n)
+{
+  for (int i = 0; i < n; i++)
+  {
+    for (int j = 0; j < n; j++)
+    {
+      cout << "* ";
+    }
+    cout << "\n";
+  }
+}
+*/
+/*void pattern2(int n)
+{
+  for (int i = 0; i < n; i++)
+  {
+    for (int j = 0; j <= i; j++)
+    {
+      cout << "* ";
+    }
+    cout << "\n";
+  }
+}*/
+/*void pattern3(int n)
+{
+  for (int i = 0; i < n; i++)
+  {
+    for (int j = 0; j <= i; j++)
+    {
+      cout << j + 1 << " ";
+    }
+    cout << "\n";
+  }
+}
+*/
+/*void pattern4(int n)
+{
+  for (int i = 1; i <= n; i++)
+  {
+    for (int j = 1; j <= i; j++)
+    {
+      cout << i << " ";
+    }
+    cout << "\n";
+  }
+}
+*/
+/*void pattern5(int n)
+{
+  for (int i = 1; i <= n; i++)
+  {
+    for (int j = n; j >= i; j--)
+    {
+      cout << "* ";
+    }
+    cout << "\n";
+  }
+}
+*/
+/*void pattern6(int n)
+{
+  for (int i = n; i >= 1; i--)
+  {
+    for (int j = 1; j <= i; j++)
+    {
+      cout << j << " ";
+    }
+    cout << "\n";
+  }
+}*/
 
+// int main()
+// {
+//   int t;
+//   cin >> t;
 
+//   for (int i = 0; i < t; i++)
+//   {
+//     int n;
+//     cin >> n;
+/*
+pattern1(n);
+pattern2(n);
+pattern3(n);
+pattern4(n);
+pattern5(n);
+pattern6(n);
+*/
 
+//   }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+//   return 0;
+// }
 
 // ***************************************************************************
 /*
@@ -138,7 +216,7 @@ Print "Difference  =  " without quotes followed by the equation result.
 using namespace std;
 
 int main(){
-  
+
 long long A,B,C,D;
 cin >> A >> B >> C >> D;
 
