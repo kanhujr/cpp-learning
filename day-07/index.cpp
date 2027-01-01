@@ -249,25 +249,10 @@ void pattern9(int n)
 }
 void pattern10(int n)
 {
-  // for (int i = 0; i < n; i++)
-  // {
-  //   for (int j = 0; j <= i; j++)
-  //   {
-  //     cout << "*";
-  //   }
-  //   cout << "\n";
-  // }
-  // for (int i = 1; i < n; i++)
-  // {
-  //   for (int j = n; j > i; j--)
-  //   {
-  //     cout << "*";
-  //   }
-  //   cout << "\n";
-  // }
   for (int i = 1; i <= 2 * n - 1; i++)
   {
     int stars = i;
+
     if (i > n)
     {
       stars = 2 * n - i;
@@ -277,6 +262,54 @@ void pattern10(int n)
       cout << "*";
     }
     cout << "\n";
+  }
+}
+void pattern11(int n)
+{
+  int start = 1;
+  for (int i = 1; i <= n; i++)
+  {
+    if (i % 2 != 0)
+    {
+      start = 1;
+    }
+    else
+    {
+      start = 0;
+    }
+    for (int j = 1; j <= i; j++)
+    {
+      cout << start;
+      start = 1 - start;
+    }
+    cout << "\n";
+  }
+}
+void pattern12(int n)
+{
+
+  int spaces = 2 * (n - 1);
+  for (int i = 1; i <= n; i++)
+  {
+    // print
+    for (int j = 1; j <= i; j++)
+    {
+      cout << j;
+    }
+    // space
+    for (int j = 1; j <= spaces; j++)
+    {
+      cout << " ";
+    }
+    // print
+
+    for (int j = i; j >= 1; j--)
+    {
+      cout << j;
+    }
+
+    cout << "\n";
+    spaces -= 2;
   }
 }
 
@@ -300,6 +333,8 @@ int main()
     // pattern8(n);
     // pattern9(n);
     // pattern10(n);
+    // pattern11(n);
+    // pattern12(n);
   }
 
   return 0;
